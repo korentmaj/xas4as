@@ -1,0 +1,16 @@
+{
+  "name": "xas4as",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "sh test/koncni.sh shots"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "^1.65.0",
+    "three": "0.186.1"
+  }
+}
